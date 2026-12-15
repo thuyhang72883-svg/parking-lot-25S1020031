@@ -3,6 +3,13 @@ SUC_CHUA = 3
 GIA_CO_BAN = {"xe_may": 3000, "o_to": 20000}
 bai_xe = [] # mỗi xe: {"bien_so": ..., "loai": ..., "gio_vao": ...}
 def gui_xe(bien_so, loai, gio_vao):
+    if len(bai_xe) >= SUC_CHUA:
+        return False
+    if loai not in GIA_CO_BAN:
+        return False
+    if any(xe["bien_so"] == bien_so for xe in bai_xe):
+        return False
+
     bai_xe.append({
         "bien_so": bien_so,
         "loai": loai,
