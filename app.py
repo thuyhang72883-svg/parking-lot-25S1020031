@@ -25,6 +25,9 @@ def xem_bai_xe():
 def lay_xe(bien_so, gio_ra):
     for i, xe in enumerate(bai_xe):
         if xe["bien_so"] == bien_so:
+            if gio_ra < xe["gio_vao"]:
+                return -1
+
             so_gio = gio_ra - xe["gio_vao"]
             phi = GIA_CO_BAN[xe["loai"]]
             if so_gio > 2:
@@ -32,5 +35,7 @@ def lay_xe(bien_so, gio_ra):
 
             bai_xe.pop(i)
             return phi
+
+    return -1
 if __name__ == "__main__":
     print("Quản lý nhà gửi xe")
