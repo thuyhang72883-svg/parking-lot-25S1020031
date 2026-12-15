@@ -3,7 +3,12 @@ SUC_CHUA = 3
 GIA_CO_BAN = {"xe_may": 3000, "o_to": 20000}
 bai_xe = [] # mỗi xe: {"bien_so": ..., "loai": ..., "gio_vao": ...}
 def gui_xe(bien_so, loai, gio_vao):
-    pass
+    bai_xe.append({
+        "bien_so": bien_so,
+        "loai": loai,
+        "gio_vao": gio_vao,
+    })
+    return True
 def xem_bai_xe():
     pass
 def lay_xe(bien_so, gio_ra):
