@@ -5,7 +5,10 @@ bai_xe = [] # mỗi xe: {"bien_so": ..., "loai": ..., "gio_vao": ...}
 def gui_xe(bien_so, loai, gio_vao):
     pass
 def xem_bai_xe():
-    pass
+    for xe in bai_xe:
+        print(
+            f"Biển số: {xe['bien_so']} | Loại: {xe['loai']} | Giờ vào: {xe['gio_vao']}"
+        )
 def lay_xe(bien_so, gio_ra):
     pass
 if __name__ == "__main__":
